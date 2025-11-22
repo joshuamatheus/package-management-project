@@ -1,0 +1,15 @@
+{
+  "originHash" : "a3f03aff22041db6f52eaccdeb81586ced1882f58f973b1304f8e90c8bbba25f",
+  "pins" : [
+    {
+      "identity" : "design-system",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/The-Last-Dance-Academy/Design-System.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "5877865f2052e73b5526edd5fb4a612b740a24fe"
+      }
+    }
+  ],
+  "version" : 3
+}
